@@ -1,19 +1,42 @@
-### Hi there 👋
-- 🌱 I’m currently a DevSecOps Engineer at Deloitte
-- 📫 How to reach me: Robertrolison99@gmail.com
-- :link: Link to: [Robert's Linkedin](https://www.linkedin.com/in/robert-rolison-233b69212/)
+<table>
+<tr>
+<td width="72%">
 
-<!--
-**RobbyPrograms/RobbyPrograms** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>Hello, I am Robby</h2>
 
-Here are some ideas to get you started:
+<pre>
+i like building stuff: full-stack apps and devops pipelines.
+currently building Repo City, a neon 3D city for your code.
+</pre>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://robbyrolison.com"><img src="https://skillicons.dev/icons?i=github" width="24" alt="Portfolio"></a>
+<a href="YOUR_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" width="24" alt="LinkedIn"></a>
+<img align="right" src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=555555" alt="Profile views">
+
+</td>
+<td width="28%"><img src="assets/avatar.png" alt="Avatar"></td>
+</tr>
+</table>
+
+## `~/tech-stack`
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,go,html,css,react,nextjs,nodejs,tailwind,supabase,postgres,docker,azure,git,github,githubactions,vercel,threejs,vscode&perline=10" alt="Tech stack">
+
+## `~/my-works`
+
+<details>
+<summary><b>Projects</b> [click to peek]</summary>
+
+- **Repo City:** your GitHub repo as a neon city. [Code](YOUR_LINK)
+- **SaveIt:** a universal content-saving app. [Code](YOUR_LINK)
+- **Space Dashboard:** real NASA and launch data. [Code](YOUR_LINK)
+
+</details>
+
+<table>
+<tr>
+<td><img src="assets/one.png" alt="Repo City"></td>
+<td><img src="assets/two.png" alt="Golf"></td>
+<td><img src="assets/three.png" alt="Climbing"></td>
+</tr>
+</table>
