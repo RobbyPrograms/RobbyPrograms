@@ -20,7 +20,7 @@ Currently a DevSecOps Engineer at Deloitte
 
 ## `~/tech-stack`
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,go,html,css,react,nextjs,nodejs,tailwind,supabase,postgres,docker,azure,git,github,githubactions,vercel,threejs,vscode&perline=10" alt="Tech stack">
+<img src="https://skillicons.dev/icons?i=ts,js,py,go,html,css,react,nextjs,nodejs,tailwind,supabase,docker,azure,git,github,githubactions,vercel,threejs,java,vscode&perline=10" alt="Tech stack">
 
 ## `~/my-works`
 
