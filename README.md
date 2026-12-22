@@ -6,7 +6,7 @@
 
 <pre>
 i like building stuff: full-stack apps and devops pipelines
-currently a DevSecOps Engineer at Deloitte</pre>
+currently a devsecops engineer at deloitte</pre>
 
 <p>
 <a href="https://robbyrolison.com"><img src="assets/portfolio.svg" width="25" alt="Portfolio"></a>&nbsp;
@@ -16,7 +16,7 @@ currently a DevSecOps Engineer at Deloitte</pre>
 </p>
 
 </td>
-<td width="26%" align="center" valign="middle"><img src="assets/avatar.jpg" width="100%" alt="Orange cat in a blanket under a starry sky"></td>
+<td width="26%" align="center" valign="middle"><img src="assets/avatar.jpg" width="100%" alt="Orange cat on a hill looking up at the stars"></td>
 </tr>
 </table>
 
@@ -72,8 +72,8 @@ currently a DevSecOps Engineer at Deloitte</pre>
 
 <table width="100%">
 <tr>
-<td width="33%" align="center"><a href="https://gitropoliss-five.vercel.app"><img src="assets/city.jpg" width="280" alt="The React repo as a neon city in Gitropolis"></a></td>
+<td width="33%" align="center"><img src="assets/cars.jpg" width="280" alt="G Wagon AMG"></td>
 <td width="33%" align="center"><img src="assets/golf.jpg" width="280" alt="Mountain golf course at golden hour"></td>
-<td width="33%" align="center"><img src="assets/climbing.jpg" width="280" alt="Climber on a sandstone face at dusk"></td>
+<td width="33%" align="center"><img src="assets/basketball.jpg" width="280" alt="Rainy city basketball court at night"></td>
 </tr>
 </table>
