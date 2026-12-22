@@ -11,7 +11,7 @@ Currently a DevSecOps Engineer at Deloitte
 
 <a href="https://robbyrolison.com"><img src="https://skillicons.dev/icons?i=github" width="24" alt="Portfolio"></a>
 <a href="(https://www.linkedin.com/in/robert-rolison/)"><img src="https://skillicons.dev/icons?i=linkedin" width="24" alt="LinkedIn"></a>
-<img align="right" src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=555555" alt="Profile views">
+<img align="right" src="https://komarev.com/ghpvc/?username=RobbyPrograms&label=Profile%20views&color=555555" alt="Profile views">
 
 </td>
 <td width="28%"><img src="assets/avatar.png" alt="Avatar"></td>
