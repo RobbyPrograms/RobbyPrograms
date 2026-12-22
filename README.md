@@ -6,11 +6,11 @@
 
 <pre>
 i like building stuff: full-stack apps and devops pipelines.
-currently building Repo City, a neon 3D city for your code.
+Currently a DevSecOps Engineer at Deloitte 
 </pre>
 
 <a href="https://robbyrolison.com"><img src="https://skillicons.dev/icons?i=github" width="24" alt="Portfolio"></a>
-<a href="YOUR_LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" width="24" alt="LinkedIn"></a>
+<a href="(https://www.linkedin.com/in/robert-rolison/)"><img src="https://skillicons.dev/icons?i=linkedin" width="24" alt="LinkedIn"></a>
 <img align="right" src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=555555" alt="Profile views">
 
 </td>
